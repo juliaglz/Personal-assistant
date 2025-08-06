@@ -1,0 +1,13 @@
+# Ignorar cachés y compilados
+__pycache__/
+*.pyc
+
+# Ignorar entorno virtual
+venv/
+.venv/
+
+# Ignorar configuración de PyCharm
+.idea/
+
+# Ignorar archivos sensibles
+Miagente/tools/gmail/auth/
